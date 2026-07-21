@@ -1,0 +1,6 @@
+{
+  "name": "Student Management System",
+  "description": "A modern, responsive Student Management System with student registration, live clock, analytics dashboard, search, filter, export to PDF/Excel, import, print, and local storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
